@@ -5,3 +5,4 @@ Sendismapp es un aplicativo que busca ser una herramienta de gran utilidad para 
 ![](https://user-images.githubusercontent.com/46930696/75836724-c6311280-5d90-11ea-859d-c1015d585577.jpeg)
 
 ## Logo del aplicativo:
+![](https://user-images.githubusercontent.com/46930696/75843986-b7535b80-5da2-11ea-8d72-591330351b97.jpeg)
