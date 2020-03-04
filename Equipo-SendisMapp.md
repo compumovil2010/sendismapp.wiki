@@ -15,5 +15,5 @@ Estudiante de ingeniería de sistemas de octavo semestre
 ![](https://user-images.githubusercontent.com/46930696/75836731-c92c0300-5d90-11ea-99e9-9cd4be2640e2.PNG)
 
 ### Guztavo Mendez 
-Estudiante de ingeniería de sistemas de séptimo semestre
+Estudiante de ingeniería de sistemas de noveno semestre
 ![](https://user-images.githubusercontent.com/46930696/75839445-d6e48700-5d96-11ea-9695-aeabceb948ef.jpeg)
