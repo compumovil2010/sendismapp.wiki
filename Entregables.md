@@ -12,3 +12,5 @@ Nota:
 ![](https://user-images.githubusercontent.com/46930696/75836725-c6311280-5d90-11ea-89a6-bf5845e53a13.jpg)
 ## Presentación
 [Presentación de SendisMapp](https://github.com/compumovil2010/sendismapp/files/4284733/Presentacion.sendismapp.pdf)
+## Mockups 
+[Mockups](https://github.com/compumovil2010/sendismapp/files/4284880/Mockups.pdf)
