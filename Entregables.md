@@ -6,15 +6,17 @@ Nota:
 
 → En el diagrama solo se presentan las pantallas y los métodos más relevantes, se omiten métodos muy básicos como get y set.
 
-![Driagrama de clases - Segunda entrega](https://user-images.githubusercontent.com/46930696/79911539-23872e80-83e6-11ea-8924-c563535741c2.jpg)
+![Driagrama de clases - Segunda entrega](https://user-images.githubusercontent.com/46930696/82996071-0982d200-9fca-11ea-96f5-b4e09d440a96.PNG)
 
 ## Diagramas de Casos de uso
-![Diagrama de Casos de Uso - Segunda entrega](https://user-images.githubusercontent.com/46930696/79911544-2550f200-83e6-11ea-9fcb-7c88e3f7fe4d.jpg)
+![Diagrama de Casos de Uso - Segunda entrega](https://user-images.githubusercontent.com/46930696/82996060-07b90e80-9fca-11ea-9c11-5dfe5b207ca2.PNG)
 
 ## Diagrama de Vistas
 ![Diagrama de Vistas - Segunda entrega](https://user-images.githubusercontent.com/46930696/79911545-25e98880-83e6-11ea-9be5-ac7b369599b3.png)
 
 ## Presentación
 [Presentación de SendisMapp](https://github.com/compumovil2010/sendismapp/files/4284733/Presentacion.sendismapp.pdf)
+## Presentación final
+[Presentación final](https://github.com/compumovil2010/sendismapp/files/4687466/Sendismapp.pdf)
 ## Mockups 
 [Mockups](https://github.com/compumovil2010/sendismapp/files/4284880/Mockups.pdf)
